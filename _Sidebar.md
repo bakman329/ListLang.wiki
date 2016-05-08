@@ -1,7 +1,7 @@
 ### About
 [Home](https://github.com/bakman329/Language/wiki)
 ### Tutorial
-[Installation(Coming Soon)](https://github.com/bakman329/Language/wiki/Installation)
+[Installation](https://github.com/bakman329/Language/wiki/Installation)
 
 [Operations](https://github.com/bakman329/Language/wiki/Tutorial)
 
