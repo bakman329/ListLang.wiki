@@ -1,5 +1,4 @@
-<img src="Images/Logo.png" width="330">
-
+<img src="https://github.com/Bakman329/Language/blob/master/Images/Logo.png" width="330">
 #ListLang Wiki
 Welcome to the ListLang wiki!
 
