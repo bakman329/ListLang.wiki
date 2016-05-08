@@ -2,7 +2,7 @@
 #ListLang Wiki
 Welcome to the ListLang wiki!
 
-This project sprouted from one that I did a while ago. In short, it was a stack-based calculator that took input in the postfix notation.
+This project sprouted from one that I did a while ago. In short, it was a stack-based calculator that took input in postfix notation.
 
 Postfix notation is a method of expressing calculations in a last-in-first-out manner.
 

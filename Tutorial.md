@@ -45,7 +45,7 @@ For example:
 
 `aB` creates the stack `97, 98`
 
-## \#
+## '#'
 The hashtag/hash mark/number sign prints, or outputs, the whole list. It does nothing else, and doesn't affect the list in any way.
 
 ## ,
