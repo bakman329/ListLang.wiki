@@ -83,6 +83,16 @@ The order is as follows:
 
 Where the dollar-sign represents the operation.
 
+## !
+An exclamation point pops the top of the stack, inverts it, then pushes the result. If the top of the stack is equal to zero, the result is one. If it is anything but zero, the result is zero.
+
+## | and &
+The pipe character and the ampersand are the logical "or" and "and" operators of ListLang.
+
+The pipe, representing "or", pops the top two elements of the stack, and pushes a one if either of them are non-zero, or pushes a zero if both of them are zero.
+
+The ampersand, representing "and", pops the top two elements of the stack, and pushes a one if both of them are non-zero, or pushes a zero if either or both of them are zero.
+
 ## :
 The colon swaps the top two elements of the list. This operator is crucial, as it is the only way to access an element other than the top of the stack.
 
