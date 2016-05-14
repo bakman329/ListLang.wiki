@@ -107,6 +107,8 @@ If the stack is `1, 2, 3`, `1$` makes the stack `1, 2, 3, 2`
 
 If there is no element at the location, the popped element is restored.
 
+Thanks to /u/NewbornMuse on Reddit for his help on this!
+
 ## . and "
 The period and double-quote pop the top of the stack, and then print them as either a number(period), or ASCII character(quote).
 
