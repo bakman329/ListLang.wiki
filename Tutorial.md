@@ -43,7 +43,7 @@ When the program reads an ASCII character, it pushes its numeric value to the to
 
 For example:
 
-`aB` creates the stack `97, 98`
+`aB` creates the stack `97, 66`
 
 ## '#'
 The hashtag/hash mark/number sign prints, or outputs, the whole list. It does nothing else, and doesn't affect the list in any way.
