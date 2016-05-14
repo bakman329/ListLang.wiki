@@ -99,9 +99,13 @@ The ampersand, representing "and", pops the top two elements of the stack, and p
 The colon swaps the top two elements of the list. This operator is crucial, as, along with the dollar sign, it is the only way to access other elements of the stack.
 
 ## $
-The dollar sign is another way to access elements in the stack. When called, it pops the top element of the stack, and stores it in `n`. It then attempts to clone the n<sup>th</sup> element to the top of the stack.
+The dollar sign is another way to access elements in the stack. When called, it pops the top element of the stack, and stores it in `n`. It then attempts to clone the element that is n elements before the top to the top of the stack.
 
-If there is no element at `n`, the popped element is restored.
+Remember, in programming, we start counting at `0`
+
+If the stack is `1, 2, 3`, `1$` makes the stack `1, 2, 3, 2`
+
+If there is no element at the location, the popped element is restored.
 
 ## . and "
 The period and double-quote pop the top of the stack, and then print them as either a number(period), or ASCII character(quote).
