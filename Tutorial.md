@@ -57,6 +57,8 @@ The "at" sign empties the whole list. This is useful when you are done doing a c
 ## '[' and ']'
 Square brackets are used to create loops. Simply put, the program will run all code between a set of square brackets until the top of the stack equals zero at the end of a run. If the top of the stack equals zero when the open bracket is first hit, the loop never runs.
 
+Loops can also be nested, meaning that you can run loops inside of loops, and so on.
+
 ## +, -, *, /, ^
 These are the arithmetic operators of ListLang. For those who are unfamiliar, the asterisk is multiplication, the slash is division, and the caret is exponent.
 
@@ -94,7 +96,12 @@ The pipe, representing "or", pops the top two elements of the stack, and pushes 
 The ampersand, representing "and", pops the top two elements of the stack, and pushes a one if both of them are non-zero, or pushes a zero if either or both of them are zero.
 
 ## :
-The colon swaps the top two elements of the list. This operator is crucial, as it is the only way to access an element other than the top of the stack.
+The colon swaps the top two elements of the list. This operator is crucial, as, along with the dollar sign, it is the only way to access other elements of the stack.
+
+## $
+The dollar sign is another way to access elements in the stack. When called, it pops the top element of the stack, and stores it in `n`. It then attempts to clone the n<sup>th</sup> element to the top of the stack.
+
+If there is no element at `n`, the popped element is restored.
 
 ## . and "
 The period and double-quote pop the top of the stack, and then print them as either a number(period), or ASCII character(quote).
